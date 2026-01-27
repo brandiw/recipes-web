@@ -1,0 +1,15 @@
+:root {
+  --brand-primary-color: #104ed5;
+  --brand-primary-background-color: #ebeece;
+  --header-background-color: #71c574;
+  --button-background: #1a1a1a;
+  --button-color: #fafafa;
+}
+
+.dark-mode {
+  --brand-primary-color: #83b5eb;
+  --brand-primary-background-color: #242424;
+  --header-background-color: #8defb9;
+  --button-background: #fafafa;
+  --button-color: #1a1a1a;
+}

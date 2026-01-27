@@ -1,3 +1,5 @@
+@import '../../theme/variables.css';
+
 .header-container {
     --border: 1px solid #242424;
 }
@@ -8,5 +10,16 @@
 
 .header-container {
     border: var(--border);
-    width: 100%;
+    background-color: var(--header-background-color);
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    padding: 1rem 0;
+    width: 100vw;
+}
+
+.header-navigation,
+.header-auth {
+    display: flex;
+    gap: 25px;
 }
