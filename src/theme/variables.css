@@ -1,15 +1,21 @@
 :root {
-  --brand-primary-color: #104ed5;
+  --brand-primary-color: #333333;
   --brand-primary-background-color: #ebeece;
-  --header-background-color: #71c574;
+  --header-background-color: #12704b;
   --button-background: #1a1a1a;
+  --button-background-hover: #2c2c2c;
   --button-color: #fafafa;
+  --button-border-color: transparent;
+  --button-border-hover-color: #19e044; 
 }
 
 .dark-mode {
-  --brand-primary-color: #83b5eb;
+  --brand-primary-color: #63b086;
   --brand-primary-background-color: #242424;
-  --header-background-color: #8defb9;
+  --header-background-color: #54ae7d;
   --button-background: #fafafa;
+  --button-background-hover: #cff2ce;
   --button-color: #1a1a1a;
+  --button-border-color: #fafafa;
+  --button-border-hover-color: #19e044;
 }
