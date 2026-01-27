@@ -1,0 +1,12 @@
+.header-container {
+    --border: 1px solid #242424;
+}
+
+.dark-mode .header-container {
+    --border: 1px solid #5027a8;
+}
+
+.header-container {
+    border: var(--border);
+    width: 100%;
+}
