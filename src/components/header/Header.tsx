@@ -8,7 +8,6 @@ function Header() {
     const userProfile = useUserProfile((state) => state.profile);
     const setProfile = useUserProfile((state) => state.setProfile);
     const clearProfile = useUserProfile((state) => state.clearProfile);
-    console.log(userProfile)
 
     return (
         <>

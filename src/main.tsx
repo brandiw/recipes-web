@@ -6,6 +6,8 @@ import App from './App.tsx';
 import About from './pages/About.tsx';
 import Blog from './pages/Blog.tsx';
 import Dashboard from './pages/Dashboard.tsx';
+import Login from './pages/Login.tsx';
+import ProtectedRoute from './components/ProtectedRoute.tsx';
 
 
 createRoot(document.getElementById('root')!).render(
@@ -15,7 +17,10 @@ createRoot(document.getElementById('root')!).render(
         <Route index element={<App />} />
         <Route path="/about" element={<About />} />
         <Route path="/blog" element={<Blog />} />
-        <Route path="/dashboard" element={<Dashboard />} />
+        <Route element={<ProtectedRoute />}>
+          <Route path="/dashboard" element={<Dashboard />} />
+        </Route>
+        <Route path="/login" element={<Login />} />
       </Routes>
     </BrowserRouter>
   </StrictMode>,
