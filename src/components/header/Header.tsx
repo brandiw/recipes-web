@@ -35,8 +35,10 @@ function Header() {
                             </>
                         ) : (
                             <>
-                                <button onClick={() => setProfile({ firstName: "Brandi", lastName: "Butler", email: "brandimichelle.0911@gmail.com"})}>{strings.NAV_LOGIN}</button>
-                                <button>{strings.NAV_SIGNUP}</button>
+                                <button onClick={() => setProfile({ id: 123, firstName: "John", lastName: "Doe", email: "jdoe@email.com"})}>{strings.NAV_SIGNUP}</button>
+                                <Link to="/login">
+                                    <button>{strings.NAV_LOGIN}</button>
+                                </Link>
                             </>
                         )}
                         <ThemeToggle />
